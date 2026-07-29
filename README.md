@@ -21,8 +21,8 @@ selectivos) y verificar que la conexión funciona.
 
 ```
 src/
-├── services/
-│   └── firebase.js          # Configuración e inicialización de Firebase
+├── firebase/
+│   └── config.js          # Configuración e inicialización de Firebase
 ├── components/
 │   └── ConexionFirebase/     # Verifica y muestra el estado de la conexión
 └── App.jsx
@@ -31,7 +31,7 @@ src/
 ## Cómo correrlo
 
 ```bash
-git clone <url-del-repo>
+git clone RI_Modulo3Unidad1_GinoSarubbi-181751
 cd firebase-parte1
 npm install
 cp .env.example .env
